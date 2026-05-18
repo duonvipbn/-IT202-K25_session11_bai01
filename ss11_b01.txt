@@ -1,0 +1,4 @@
+CALL CancelAppointment(105);
+
+Thiếu điều kiện lọc Câu lệnh UPDATE trong Procedure chỉ định danh theo appointment_id  không kiểm tra trạng thái hiện tại 
+Hệ thống bỏ qua yêu cầu "Chỉ được phép hủy những lịch khám đang ở trạng thái Pending"
